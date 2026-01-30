@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Zen & Co</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <style>
+        /* Couleur beige pour les titres */
+        .page-title,
+        .section-title,
+        .contact-info h5 {
+            color: #8c6d46 !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== HEADER & NAVBAR ===== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-spa me-2"></i>Zen & Co
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-label="Toggle navigation" aria-expanded="false" aria-controls="navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="reservation.html">Réservation</a></li>
+                        <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
+                        <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="container my-5 pt-5">
+        <!-- Titre principal -->
+        <div class="text-center mb-5">
+            <h1 class="page-title mb-3">
+                <i class="fas fa-envelope me-2"></i>Contactez-nous
+            </h1>
+            <p class="lead">Nous sommes à votre écoute pour répondre à toutes vos questions et prendre soin de vous.</p>
+        </div>
+
+        <div class="row">
+            <!-- Colonne gauche : Informations de contact -->
+            <div class="col-lg-5 mb-5 mb-lg-0">
+                <div class="contact-info p-4 rounded">
+                    <h2 class="section-title mb-4">
+                        <i class="fas fa-map-marker-alt me-2"></i>Nos Coordonnées
+                    </h2>
+                    
+                    <div class="mb-4">
+                        <h5><i class="fas fa-store me-2"></i>Adresse du salon</h5>
+                        <p class="mb-0">123 Rue du Calme</p>
+                        <p>75015 Paris, France</p>
+                        <a href="https://maps.google.com/?q=123+Rue+du+Calme+75015+Paris" 
+   target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm">
+    <i class="fas fa-directions me-1"></i>Itinéraire
+</a>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5><i class="fas fa-phone me-2"></i>Téléphone</h5>
+                        <p class="mb-2">01 23 45 67 89</p>
+                        <p class="text-muted small">Appel non surtaxé</p>
+                        <a href="tel:+33123456789" class="btn btn-outline-primary btn-sm">
+                            <i class="fas fa-phone me-1"></i>Appeler maintenant
+                        </a>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5><i class="fas fa-envelope me-2"></i>Email</h5>
+                        <p class="mb-2">contact@zen-co.fr</p>
+                        <p class="text-muted small">Réponse sous 24h</p>
+                        <a href="mailto:contact@zen-co.fr" class="btn btn-outline-primary btn-sm">
+                            <i class="fas fa-paper-plane me-1"></i>Envoyer un email
+                        </a>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5><i class="fas fa-clock me-2"></i>Horaires d'ouverture</h5>
+                        <table class="table table-sm">
+                            <tr>
+                                <td>Lundi - Vendredi</td>
+                                <td>9h - 19h</td>
+                            </tr>
+                            <tr>
+                                <td>Samedi</td>
+                                <td>9h - 18h</td>
+                            </tr>
+                            <tr>
+                                <td>Dimanche</td>
+                                <td class="text-muted">Fermé</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="mb-4">
+                        <h5><i class="fas fa-calendar-alt me-2"></i>Fermetures exceptionnelles</h5>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-star text-warning me-2"></i>1er janvier</li>
+                            <li><i class="fas fa-star text-warning me-2"></i>25 décembre</li>
+                            <li><i class="fas fa-star text-warning me-2"></i>15 août</li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <h5 class="mb-3">Suivez-nous</h5>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="social-icon" aria-label="Facebook">
+                                <i class="fab fa-facebook-f fa-lg"></i>
+                            </a>
+                            <a href="#" class="social-icon" aria-label="Instagram">
+                                <i class="fab fa-instagram fa-lg"></i>
+                            </a>
+                            <a href="#" class="social-icon" aria-label="TikTok">
+                                <i class="fab fa-tiktok fa-lg"></i>
+                            </a>
+                            <a href="#" class="social-icon" aria-label="Pinterest">
+                                <i class="fab fa-pinterest-p fa-lg"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonne droite : Formulaire de contact -->
+            <div class="col-lg-7">
+                <div class="card border-0 shadow-lg">
+                    <div class="card-body p-4 p-md-5">
+                        <h2 class="section-title mb-4">
+                            <i class="fas fa-comments me-2"></i>Envoyez-nous un message
+                        </h2>
+                        
+                        <form id="contactForm" action="#" method="post">
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label for="contact-nom" class="form-label">Nom <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="contact-nom" name="nom" required 
+                                           placeholder="Votre nom">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contact-prenom" class="form-label">Prénom <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="contact-prenom" name="prenom" required 
+                                           placeholder="Votre prénom">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label for="contact-email" class="form-label">Email <span class="text-danger">*</span></label>
+                                    <input type="email" class="form-control" id="contact-email" name="email" required 
+                                           placeholder="exemple@email.com">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contact-telephone" class="form-label">Téléphone</label>
+                                    <input type="tel" class="form-control" id="contact-telephone" name="telephone" 
+                                           placeholder="01 23 45 67 89">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="contact-sujet" class="form-label">Sujet <span class="text-danger">*</span></label>
+                                <select class="form-select" id="contact-sujet" name="sujet" required>
+                                    <option value="" selected disabled>Sélectionnez un sujet</option>
+                                    <option value="reservation">Question sur une réservation</option>
+                                    <option value="service">Information sur un service</option>
+                                    <option value="produit">Question sur nos produits</option>
+                                    <option value="emploi">Candidature spontanée</option>
+                                    <option value="autre">Autre demande</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="contact-message" class="form-label">Message <span class="text-danger">*</span></label>
+                                <textarea class="form-control" id="contact-message" name="message" rows="6" required 
+                                          placeholder="Décrivez-nous votre demande..."></textarea>
+                                <div class="form-text">Maximum 500 caractères</div>
+                            </div>
+
+                            <div class="mb-4">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="newsletter-contact" name="newsletter" checked>
+                                    <label class="form-check-label" for="newsletter-contact">
+                                        Je souhaite recevoir la newsletter Zen & Co (conseils bien-être, offres spéciales)
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="form-text">
+                                    <i class="fas fa-shield-alt me-1"></i>Vos données sont confidentielles
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="fas fa-paper-plane me-2"></i>Envoyer le message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Section FAQ rapide -->
+                <div class="card border-0 shadow-sm mt-4">
+                    <div class="card-body p-4">
+                        <h5 class="section-title mb-3">
+                            <i class="fas fa-question-circle me-2"></i>Questions fréquentes
+                        </h5>
+                        <div class="accordion accordion-flush" id="faqContact">
+                            <div class="accordion-item">
+                                <h6 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1-contact">
+                                        Quel est le délai de réponse ?
+                                    </button>
+                                </h6>
+                                <div id="faq1-contact" class="accordion-collapse collapse" data-bs-parent="#faqContact">
+                                    <div class="accordion-body">
+                                        Nous répondons à tous les emails dans les 24 heures ouvrables.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h6 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2-contact">
+                                        Puis-je annuler mon rendez-vous par email ?
+                                    </button>
+                                </h6>
+                                <div id="faq2-contact" class="accordion-collapse collapse" data-bs-parent="#faqContact">
+                                    <div class="accordion-body">
+                                        Oui, envoyez-nous un email avec votre nom, prénom et date du rendez-vous.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section Carte -->
+        <section class="my-5">
+            <h2 class="section-title text-center mb-4">
+                <i class="fas fa-map-marked-alt me-2"></i>Notre Emplacement
+            </h2>
+            
+            <div class="card border-0 shadow-lg">
+                <div class="card-body p-0">
+                    <div class="ratio ratio-16x9">
+                        <!-- Carte Google Maps intégrée -->
+                        <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.991625693759!2d2.292292615509614!3d48.85837360866179!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fe50dc6e42d%3A0x7b6b1b3b3b3b3b3b!2sParis%2C%20France!5e0!3m2!1sfr!2sfr!4v1612356789012!5m2!1sfr!2sfr" 
+    class="map-iframe"
+    allowfullscreen="" 
+    title="Carte Google Maps du salon Zen & Co à Paris"
+    data-loading="lazy">
+</iframe>
+                    </div>
+                    <div class="p-4">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h6><i class="fas fa-subway me-2"></i>Accès en transport</h6>
+                                <ul class="list-unstyled small">
+                                    <li>Métro: Ligne 6 (Cambronne)</li>
+                                    <li>Bus: 80, 88</li>
+                                    <li>Vélib' station n°15107</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <h6><i class="fas fa-parking me-2"></i>Parking</h6>
+                                <ul class="list-unstyled small">
+                                    <li>Parking Cambronne: 50 places</li>
+                                    <li>Parking Rue de Vaugirard</li>
+                                    <li>Stationnement gratuit le dimanche</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <h6><i class="fas fa-wheelchair me-2"></i>Accessibilité</h6>
+                                <ul class="list-unstyled small">
+                                    <li>Entrée de plain-pied</li>
+                                    <li>Toilettes accessibles</li>
+                                    <li>Place réservée devant</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Zen & Co</h5>
+                    <p>Votre salon de bien-être à Paris.</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Rue du Calme, 75015 Paris</p>
+                    <p><i class="fas fa-phone me-2"></i>01 23 45 67 89</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Horaires</h5>
+                    <p>Lun - Ven : 9h - 19h</p>
+                    <p>Samedi : 9h - 18h</p>
+                    <p>Dimanche : Fermé</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Suivez-nous</h5>
+                    <a href="#" class="text-white me-3" aria-label="Facebook">
+                        <i class="fab fa-facebook fa-2x"></i>
+                    </a>
+                    <a href="#" class="text-white me-3" aria-label="Instagram">
+                        <i class="fab fa-instagram fa-2x"></i>
+                    </a>
+                    <a href="#" class="text-white" aria-label="TikTok">
+                        <i class="fab fa-tiktok fa-2x"></i>
+                    </a>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="text-center mb-0">&copy; 2025 Zen & Co - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Zen & Co</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/apropos.css">
+    <style>
+        /* Couleur beige pour les titres */
+        .page-title,
+        .section-title,
+        .section-title i,
+        .team-name {
+            color: #8c6d46 !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== HEADER & NAVBAR ===== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-spa me-2"></i>Zen & Co
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-label="Toggle navigation" aria-expanded="false" aria-controls="navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="reservation.html">Réservation</a></li>
+                        <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="apropos.html">À propos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="container my-5 pt-5">
+        <!-- Hero Section -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="page-title mb-4">
+                    <i class="fas fa-heart me-2"></i>Notre Histoire & Notre Philosophie
+                </h1>
+                <p class="lead">Depuis 2010, nous créons des moments de bien-être authentiques dans un cadre apaisant.</p>
+            </div>
+        </div>
+
+        <!-- Notre Histoire -->
+        <section class="mb-5 py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="images/apropos/histoire.jpg" alt="Fondatrice du salon Zen & Co" class="img-fluid rounded shadow-lg">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title mb-4">
+                        <i class="fas fa-book-open me-2"></i>Notre Histoire
+                    </h2>
+                    <p class="mb-3">
+                        Fondé en 2010 par <strong>Sophie Martin</strong>, Zen & Co est né d'une passion pour le bien-être authentique et le désir de créer un havre de paix au cœur de Paris.
+                    </p>
+                    <p class="mb-3">
+                        Après 15 ans d'expérience dans les plus grands spas d'Europe, Sophie a souhaité créer un espace où chaque client se sente unique, écouté et choyé.
+                    </p>
+                    <p class="mb-4">
+                        Ce qui a commencé comme un petit salon de coiffure est rapidement devenu un espace de bien-être complet, reconnu pour son approche holistique et ses produits naturels.
+                    </p>
+                    <div class="d-flex align-items-center">
+                        <div class="me-4">
+                            <h3 class="h1 mb-0">14+</h3>
+                            <p class="text-muted mb-0">Ans d'expérience</p>
+                        </div>
+                        <div class="me-4">
+                            <h3 class="h1 mb-0">5000+</h3>
+                            <p class="text-muted mb-0">Clients satisfaits</p>
+                        </div>
+                        <div>
+                            <h3 class="h1 mb-0">100%</h3>
+                            <p class="text-muted mb-0">Produits naturels</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nos Valeurs -->
+        <section class="mb-5 py-5 bg-light rounded">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-star me-2"></i>Nos Valeurs
+            </h2>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 text-center p-4 valeur-card">
+                        <div class="valeur-icon mb-3">
+                            <i class="fas fa-leaf fa-3x"></i>
+                        </div>
+                        <h4 class="section-title mb-3">Nature & Authenticité</h4>
+                        <p>Nous privilégions les produits naturels, biologiques et locaux. Chaque ingrédient est sélectionné pour sa qualité et son respect de l'environnement.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 text-center p-4 valeur-card">
+                        <div class="valeur-icon mb-3">
+                            <i class="fas fa-hands-helping fa-3x"></i>
+                        </div>
+                        <h4 class="section-title mb-3">Bien-être Holistique</h4>
+                        <p>Nous considérons chaque personne dans sa globalité. Nos soins visent à harmoniser corps, esprit et émotions pour un bien-être durable.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 text-center p-4 valeur-card">
+                        <div class="valeur-icon mb-3">
+                            <i class="fas fa-user-friends fa-3x"></i>
+                        </div>
+                        <h4 class="section-title mb-3">Relation de Confiance</h4>
+                        <p>Votre confiance est notre priorité. Nous prenons le temps de vous écouter et de personnaliser chaque soin selon vos besoins spécifiques.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notre Équipe -->
+        <section class="mb-5 py-5">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-users me-2"></i>Rencontrez Notre Équipe
+            </h2>
+            
+            <div class="row g-4">
+                <!-- Membre 1 -->
+<div class="col-lg-3 col-md-6">
+    <div class="card team-card border-0 text-center">
+        <img src="images/apropos/team-1.jpg" class="card-img-top team-img" alt="Sophie Martin - Fondatrice">
+        <div class="card-body">
+            <h4 class="team-name mb-1">Sophie Martin</h4>
+            <p class="text-muted mb-3">Fondatrice & Esthéticienne</p>
+            <p class="card-text">15 ans d'expérience en soins holistiques et médecines douces.</p>
+            <div class="team-social mt-3">
+                <a href="#" class="text-muted me-2" aria-label="Instagram de Sophie Martin">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="text-muted" aria-label="LinkedIn de Sophie Martin">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Membre 2 -->
+<div class="col-lg-3 col-md-6">
+    <div class="card team-card border-0 text-center">
+        <img src="images/apropos/team-2.jpg" class="card-img-top team-img" alt="Marie Laurent - Coiffeuse">
+        <div class="card-body">
+            <h4 class="team-name mb-1">Marie Laurent</h4>
+            <p class="text-muted mb-3">Coiffeuse Coloriste</p>
+            <p class="card-text">Spécialiste en coloration végétale et coupes modernes.</p>
+            <div class="team-social mt-3">
+                <a href="#" class="text-muted me-2" aria-label="Instagram de Marie Laurent">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="text-muted" aria-label="Pinterest de Marie Laurent">
+                    <i class="fab fa-pinterest"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Membre 3 -->
+<div class="col-lg-3 col-md-6">
+    <div class="card team-card border-0 text-center">
+        <img src="images/apropos/team-3.jpg" class="card-img-top team-img" alt="Thomas Dubois - Masseur">
+        <div class="card-body">
+            <h4 class="team-name mb-1">Thomas Dubois</h4>
+            <p class="text-muted mb-3">Masseur Thérapeutique</p>
+            <p class="card-text">Diplômé en massothérapie et techniques de relaxation.</p>
+            <div class="team-social mt-3">
+                <a href="#" class="text-muted me-2" aria-label="Instagram de Thomas Dubois">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="text-muted" aria-label="YouTube de Thomas Dubois">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Membre 4 -->
+<div class="col-lg-3 col-md-6">
+    <div class="card team-card border-0 text-center">
+        <img src="images/apropos/team-4.jpg" class="card-img-top team-img" alt="Julie Petit - Réceptionniste">
+        <div class="card-body">
+            <h4 class="team-name mb-1">Julie Petit</h4>
+            <p class="text-muted mb-3">Réceptionniste & Conseillère</p>
+            <p class="card-text">Votre premier contact, toujours disponible pour vous conseiller.</p>
+            <div class="team-social mt-3">
+                <a href="#" class="text-muted me-2" aria-label="Instagram de Julie Petit">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="text-muted" aria-label="Facebook de Julie Petit">
+                    <i class="fab fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="mb-5 py-5 bg-light rounded">
+            <h2 class="section-title text-center mb-5">
+                <i class="fas fa-award me-2"></i>Nos Certifications
+            </h2>
+            
+            <div class="row align-items-center">
+                <div class="col-md-3 text-center mb-4">
+                    <div class="certification-item p-4">
+                        <i class="fas fa-seedling fa-3x mb-3"></i>
+                        <h5>Bio & Éco-responsable</h5>
+                        <p class="small text-muted">Certifié Ecocert</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 text-center mb-4">
+                    <div class="certification-item p-4">
+                        <i class="fas fa-hand-holding-heart fa-3x mb-3"></i>
+                        <h5>Éthique & Bien-être Animal</h5>
+                        <p class="small text-muted">Cruelty Free</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 text-center mb-4">
+                    <div class="certification-item p-4">
+                        <i class="fas fa-recycle fa-3x mb-3"></i>
+                        <h5>Recyclage & Zéro Déchet</h5>
+                        <p class="small text-muted">Label Green Salon</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 text-center mb-4">
+                    <div class="certification-item p-4">
+                        <i class="fas fa-users fa-3x mb-3"></i>
+                        <h5>Qualité de Service</h5>
+                        <p class="small text-muted">Certifié AFNOR</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="text-center my-5 py-5">
+            <h2 class="section-title mb-4">Prêt à vivre l'expérience Zen & Co ?</h2>
+            <p class="lead mb-4">Rejoignez notre communauté de clients satisfaits et découvrez la différence d'un soin personnalisé.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="reservation.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-calendar-check me-2"></i>Réserver un soin
+                </a>
+                <a href="contact.html" class="btn btn-outline-primary btn-lg">
+                    <i class="fas fa-envelope me-2"></i>Nous contacter
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Zen & Co</h5>
+                    <p>Votre salon de bien-être à Paris.</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Rue du Calme, 75015 Paris</p>
+                    <p><i class="fas fa-phone me-2"></i>01 23 45 67 89</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Horaires</h5>
+                    <p>Lun - Ven : 9h - 19h</p>
+                    <p>Samedi : 9h - 18h</p>
+                    <p>Dimanche : Fermé</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Suivez-nous</h5>
+                    <a href="#" class="text-white me-3" aria-label="Facebook">
+                        <i class="fab fa-facebook fa-2x"></i>
+                    </a>
+                    <a href="#" class="text-white me-3" aria-label="Instagram">
+                        <i class="fab fa-instagram fa-2x"></i>
+                    </a>
+                    <a href="#" class="text-white" aria-label="TikTok">
+                        <i class="fab fa-tiktok fa-2x"></i>
+                    </a>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="text-center mb-0">&copy; 2025 Zen & Co - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

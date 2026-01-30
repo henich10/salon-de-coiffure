@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation - Zen & Co</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reservation.css">
+    <style>
+        /* Couleur beige pour les titres et icônes */
+        .reservation-title, 
+        .section-title,
+        .section-title i {
+            color: #8c6d46 !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== HEADER & NAVBAR ===== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-spa me-2"></i>Zen & Co
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-label="Toggle navigation" aria-expanded="false" aria-controls="navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="reservation.html">Réservation</a></li>
+                        <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
+                        <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="container my-5 pt-5">
+        <div class="row">
+            <!-- Colonne principale -->
+            <div class="col-lg-8 mx-auto">
+                <!-- TITRE PRINCIPAL EN BEIGE -->
+                <h1 class="text-center mb-4 reservation-title">
+                    <i class="fas fa-calendar-alt me-2"></i>Réservation en ligne
+                </h1>
+                <p class="text-center mb-5">Réservez votre soin en quelques clics. Notre équipe vous confirmera la disponibilité par e-mail ou téléphone dans les 24h.</p>
+
+                <!-- Alert d'information (Bootstrap) -->
+                <div class="alert alert-info mb-4">
+                    <i class="fas fa-info-circle me-2"></i>
+                    <strong>Important :</strong> Toute réservation est confirmée uniquement après validation par notre équipe. Annulation possible jusqu'à 24h avant.
+                </div>
+
+                <!-- Formulaire de réservation -->
+                <form id="reservationForm" action="#" method="post">
+                    <!-- Fieldset 1 : Informations personnelles EN BEIGE -->
+                    <fieldset class="mb-5 p-4 border rounded bg-light">
+                        <legend class="h4 mb-3 section-title">
+                            <i class="fas fa-user me-2"></i>Informations personnelles
+                        </legend>
+                        
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="nom" class="form-label">Nom <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="nom" name="nom" required 
+                                       placeholder="Votre nom" autocomplete="family-name">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="prenom" class="form-label">Prénom <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="prenom" name="prenom" required 
+                                       placeholder="Votre prénom" autocomplete="given-name">
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">E-mail <span class="text-danger">*</span></label>
+                                <input type="email" class="form-control" id="email" name="email" required 
+                                       placeholder="exemple@email.com" autocomplete="email">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="telephone" class="form-label">Téléphone <span class="text-danger">*</span></label>
+                                <input type="tel" class="form-control" id="telephone" name="telephone" required 
+                                       placeholder="01 23 45 67 89" autocomplete="tel">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Fieldset 2 : Détails de la réservation -->
+                    <fieldset class="mb-5 p-4 border rounded bg-light">
+                        <legend class="h4 mb-3 section-title">
+                            <i class="fas fa-spa me-2"></i>Détails de la réservation
+                        </legend>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="service" class="form-label">Service choisi <span class="text-danger">*</span></label>
+                                <select class="form-select" id="service" name="service" required>
+                                    <option value="" selected disabled>Sélectionnez un service</option>
+                                    <option value="coiffure">Coupe femme (45€)</option>
+                                    <option value="coloration">Coloration (65€)</option>
+                                    <option value="soin-visage">Soin du visage (55€)</option>
+                                    <option value="massage">Massage relaxant (70€)</option>
+                                    <option value="manucure">Manucure (35€)</option>
+                                    <option value="forfait">Forfait journée (120€)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="employe" class="form-label">Préférence de styliste</label>
+                                <select class="form-select" id="employe" name="employe">
+                                    <option value="" selected>Peu importe</option>
+                                    <option value="sophie">Sophie</option>
+                                    <option value="marie">Marie</option>
+                                    <option value="thomas">Thomas</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="date" class="form-label">Date souhaitée <span class="text-danger">*</span></label>
+                                <input type="date" class="form-control" id="date" name="date" required 
+                                       min="2025-01-01">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="heure" class="form-label">Heure souhaitée <span class="text-danger">*</span></label>
+                                <select class="form-select" id="heure" name="heure" required>
+                                    <option value="" selected disabled>Choisissez une heure</option>
+                                    <option value="09:00">09:00</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="17:00">17:00</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="duree" class="form-label">Durée estimée</label>
+                            <input type="range" class="form-range" id="duree" name="duree" min="30" max="180" step="30" value="60">
+                            <div class="d-flex justify-content-between">
+                                <small>30 min</small>
+                                <small>1h</small>
+                                <small>1h30</small>
+                                <small>2h</small>
+                                <small>2h30</small>
+                                <small>3h</small>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Fieldset 3 : Informations complémentaires EN BEIGE -->
+                    <fieldset class="mb-5 p-4 border rounded bg-light">
+                        <legend class="h4 mb-3 section-title">
+                            <i class="fas fa-comment-dots me-2"></i>Informations complémentaires
+                        </legend>
+
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message (allergies, préférences, etc.)</label>
+                            <textarea class="form-control" id="message" name="message" rows="4" 
+                                      placeholder="Précisez ici toute information utile..."></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter" checked>
+                                <label class="form-check-label" for="newsletter">
+                                    Je souhaite recevoir la newsletter Zen & Co (offres spéciales, conseils bien-être)
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="conditions" name="conditions" required>
+                                <label class="form-check-label" for="conditions">
+                                    J'accepte les <a href="#" data-bs-toggle="modal" data-bs-target="#conditionsModal">conditions générales</a> <span class="text-danger">*</span>
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Boutons de soumission -->
+                    <div class="d-flex justify-content-between mb-5">
+                        <button type="reset" class="btn btn-outline-secondary">
+                            <i class="fas fa-eraser me-2"></i>Effacer
+                        </button>
+                        <button type="submit" class="btn btn-primary btn-lg px-5">
+                            <i class="fas fa-paper-plane me-2"></i>Envoyer ma réservation
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Section d'aide -->
+                <div class="card bg-light border-0 mt-4">
+                    <div class="card-body">
+                        <h5 class="card-title section-title">
+                            <i class="fas fa-question-circle me-2"></i>Besoin d'aide ?
+                        </h5>
+                        <p class="card-text">
+                            Pour toute question ou réservation urgente, contactez-nous directement :
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-phone me-2"></i><strong>Par téléphone :</strong> 01 23 45 67 89</li>
+                            <li><i class="fas fa-envelope me-2"></i><strong>Par e-mail :</strong> contact@zen-co.fr</li>
+                            <li><i class="fas fa-clock me-2"></i><strong>Horaires :</strong> Lun-Sam 9h-19h</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== MODAL Conditions générales (Bootstrap) ===== -->
+    <div class="modal fade" id="conditionsModal" tabindex="-1" aria-labelledby="conditionsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title section-title" id="conditionsModalLabel">Conditions générales de réservation</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h6 class="section-title">1. Confirmation de réservation</h6>
+                    <p>Votre réservation n'est définitive qu'après confirmation par notre équipe (par e-mail ou téléphone).</p>
+                    
+                    <h6 class="section-title">2. Annulation</h6>
+                    <p>Vous pouvez annuler gratuitement jusqu'à 24h avant le rendez-vous. Passé ce délai, des frais de 50% pourront être appliqués.</p>
+                    
+                    <h6 class="section-title">3. Retard</h6>
+                    <p>En cas de retard supérieur à 15 minutes, nous nous réservons le droit de réduire la durée du soin.</p>
+                    
+                    <h6 class="section-title">4. Paiement</h6>
+                    <p>Le paiement s'effectue sur place, après la prestation.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Zen & Co</h5>
+                    <p>Votre salon de bien-être à Paris.</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Rue du Calme, 75015 Paris</p>
+                    <p><i class="fas fa-phone me-2"></i>01 23 45 67 89</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Horaires</h5>
+                    <p>Lun - Ven : 9h - 19h</p>
+                    <p>Samedi : 9h - 18h</p>
+                    <p>Dimanche : Fermé</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Suivez-nous</h5>
+                    <a href="#" class="text-white me-3" aria-label="Facebook">
+                        <i class="fab fa-facebook fa-2x"></i>
+                    </a>
+                    <a href="#" class="text-white me-3" aria-label="Instagram">
+                        <i class="fab fa-instagram fa-2x"></i>
+                    </a>
+                    <a href="#" class="text-white" aria-label="TikTok">
+                        <i class="fab fa-tiktok fa-2x"></i>
+                    </a>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="text-center mb-0">&copy; 2025 Zen & Co - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Zen & Co</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/services.css">
+    <style>
+        /* Couleur beige pour les titres */
+        .page-title,
+        .service-category,
+        .service-name,
+        .modal-title {
+            color: #8c6d46 !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== HEADER & NAVBAR ===== -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-spa me-2"></i>Zen & Co
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-label="Toggle navigation" aria-expanded="false" aria-controls="navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="reservation.html">Réservation</a></li>
+                        <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
+                        <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="container my-5 pt-5">
+        <!-- Hero Section -->
+        <div class="text-center mb-5">
+            <h1 class="page-title mb-3">
+                <i class="fas fa-concierge-bell me-2"></i>Nos Services & Tarifs
+            </h1>
+            <p class="lead">Découvrez notre gamme complète de soins beauté et bien-être, réalisés avec des produits naturels et bio.</p>
+            
+            <!-- Navigation rapide -->
+            <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
+                <a href="#coiffure" class="btn btn-outline-primary btn-sm">Coiffure</a>
+                <a href="#soins-visage" class="btn btn-outline-primary btn-sm">Soins Visage</a>
+                <a href="#massage" class="btn btn-outline-primary btn-sm">Massage</a>
+                <a href="#beaute-mains" class="btn btn-outline-primary btn-sm">Beauté des Mains</a>
+                <a href="#epilation" class="btn btn-outline-primary btn-sm">Épilation</a>
+                <a href="#forfaits" class="btn btn-outline-primary btn-sm">Forfaits</a>
+            </div>
+        </div>
+
+        <!-- Alert Promotion -->
+        <div class="alert alert-success mb-5">
+            <div class="d-flex align-items-center">
+                <i class="fas fa-gift fa-2x me-3"></i>
+                <div>
+                    <h5 class="alert-heading mb-1">Offre spéciale du mois !</h5>
+                    <p class="mb-0">Pour toute première visite, bénéficiez de <strong>15% de réduction</strong> sur votre premier soin. Code: ZEN15</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section Coiffure -->
+        <section id="coiffure" class="mb-5 py-4">
+            <h2 class="service-category mb-4">
+                <i class="fas fa-cut me-2"></i>Coiffure
+            </h2>
+            
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="service-name mb-0">Coupe Femme</h4>
+                                <span class="badge bg-primary">45€</span>
+                            </div>
+                            <p class="card-text">Coupe personnalisée selon votre morphologie et style de vie. Shampoing, coupe, brushing inclus.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li><i class="fas fa-clock me-2"></i><strong>Durée :</strong> 1h</li>
+                                <li><i class="fas fa-leaf me-2"></i>Shampoing bio inclus</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalCoupeFemme">
+                                    <i class="fas fa-info-circle me-1"></i>Détails
+                                </button>
+                                <a href="reservation.html?service=coupe-femme" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-calendar me-1"></i>Réserver
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="service-name mb-0">Coloration</h4>
+                                <span class="badge bg-primary">65€ - 85€</span>
+                            </div>
+                            <p class="card-text">Coloration 100% végétale ou semi-permanente. Consultation préalable pour le choix des teintes.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li><i class="fas fa-clock me-2"></i><strong>Durée :</strong> 1h30 - 2h30</li>
+                                <li><i class="fas fa-leaf me-2"></i>Produits végétaux</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalColoration">
+                                    <i class="fas fa-info-circle me-1"></i>Détails
+                                </button>
+                                <a href="reservation.html?service=coloration" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-calendar me-1"></i>Réserver
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="service-name mb-0">Soin Capillaire</h4>
+                                <span class="badge bg-primary">55€</span>
+                            </div>
+                            <p class="card-text">Soin nourrissant à l'huile d'argan ou kératine naturelle pour cheveux secs ou abîmés.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li><i class="fas fa-clock me-2"></i><strong>Durée :</strong> 1h15</li>
+                                <li><i class="fas fa-leaf me-2"></i>Huile d'argan bio</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalSoinCapillaire">
+                                    <i class="fas fa-info-circle me-1"></i>Détails
+                                </button>
+                                <a href="reservation.html?service=soin-capillaire" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-calendar me-1"></i>Réserver
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Soins Visage -->
+        <section id="soins-visage" class="mb-5 py-4">
+            <h2 class="service-category mb-4">
+                <i class="fas fa-spa me-2"></i>Soins du Visage
+            </h2>
+            
+            <div class="row g-4">
+                <!-- Service 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="service-name mb-0">Nettoyage Peau</h4>
+                                <span class="badge bg-primary">60€</span>
+                            </div>
+                            <p class="card-text">Nettoyage profond, gommage doux, extraction manuelle et masque hydratant.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li><i class="fas fa-clock me-2"></i><strong>Durée :</strong> 1h15</li>
+                                <li><i class="fas fa-leaf me-2"></i>Adapté à votre type de peau</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalNettoyage">
+                                    <i class="fas fa-info-circle me-1"></i>Détails
+                                </button>
+                                <a href="reservation.html?service=nettoyage-peau" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-calendar me-1"></i>Réserver
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="service-name mb-0">Soin Anti-Âge</h4>
+                                <span class="badge bg-primary">75€</span>
+                            </div>
+                            <p class="card-text">Soin lifting aux acides hyaluroniques végétaux et massage facial drainant.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li><i class="fas fa-clock me-2"></i><strong>Durée :</strong> 1h30</li>
+                                <li><i class="fas fa-leaf me-2"></i>Actifs botaniques</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalAntiage">
+                                    <i class="fas fa-info-circle me-1"></i>Détails
+                                </button>
+                                <a href="reservation.html?service=anti-age" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-calendar me-1"></i>Réserver
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="service-name mb-0">Rajeunissement par LED</h4>
+                                <span class="badge bg-primary">90€</span>
+                            </div>
+                            <p class="card-text">Thérapie lumineuse LED pour stimuler le collagène et réduire les rides.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li><i class="fas fa-clock me-2"></i><strong>Durée :</strong> 45 min</li>
+                                <li><i class="fas fa-leaf me-2"></i>Technologie non invasive</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalLED">
+                                    <i class="fas fa-info-circle me-1"></i>Détails
+                                </button>
+                                <a href="reservation.html?service=led" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-calendar me-1"></i>Réserver
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Massage -->
+        <section id="massage" class="mb-5 py-4">
+            <h2 class="service-category mb-4">
+                <i class="fas fa-hand-holding-heart me-2"></i>Massage & Relaxation
+            </h2>
+            
+            <div class="row g-4">
+                <!-- Service 7 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="service-name mb-0">Massage Relaxant</h4>
+                                <span class="badge bg-primary">70€</span>
+                            </div>
+                            <p class="card-text">Massage suédois aux huiles essentielles pour détendre les muscles et apaiser l'esprit.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li><i class="fas fa-clock me-2"></i><strong>Durée :</strong> 1h</li>
+                                <li><i class="fas fa-leaf me-2"></i>Huiles essentielles bio</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalMassageRelaxant">
+                                    <i class="fas fa-info-circle me-1"></i>Détails
+                                </button>
+                                <a href="reservation.html?service=massage-relaxant" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-calendar me-1"></i>Réserver
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 8 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="service-name mb-0">Massage Thérapeutique</h4>
+                                <span class="badge bg-primary">85€</span>
+                            </div>
+                            <p class="card-text">Massage profond pour soulager les tensions musculaires et les douleurs chroniques.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li><i class="fas fa-clock me-2"></i><strong>Durée :</strong> 1h15</li>
+                                <li><i class="fas fa-leaf me-2"></i>Adapté à vos besoins</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalMassageTherapeutique">
+                                    <i class="fas fa-info-circle me-1"></i>Détails
+                                </button>
+                                <a href="reservation.html?service=massage-therapeutique" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-calendar me-1"></i>Réserver
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 9 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 class="service-name mb-0">Massage aux Pierres Chaudes</h4>
+                                <span class="badge bg-primary">95€</span>
+                            </div>
+                            <p class="card-text">Massage avec des pierres volcaniques chaudes pour une relaxation profonde.</p>
+                            <ul class="list-unstyled mb-3">
+                                <li><i class="fas fa-clock me-2"></i><strong>Durée :</strong> 1h30</li>
+                                <li><i class="fas fa-leaf me-2"></i>Pierres basaltiques naturelles</li>
+                            </ul>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalPierresChaudes">
+                                    <i class="fas fa-info-circle me-1"></i>Détails
+                                </button>
+                                <a href="reservation.html?service=pierres-chaudes" class="btn btn-primary btn-sm">
+                                    <i class="fas fa-calendar me-1"></i>Réserver
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tableau comparatif des forfaits -->
+        <section id="forfaits" class="mb-5 py-4">
+            <h2 class="service-category mb-4">
+                <i class="fas fa-gift me-2"></i>Forfaits & Packages
+            </h2>
+            
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead class="table-light">
+                        <tr>
+                            <th scope="col">Forfait</th>
+                            <th scope="col">Services Inclus</th>
+                            <th scope="col">Durée</th>
+                            <th scope="col">Prix</th>
+                            <th scope="col">Économie</th>
+                            <th scope="col"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Découverte</strong></td>
+                            <td>Coupe + Soin visage basique</td>
+                            <td>2h15</td>
+                            <td><span class="text-decoration-line-through">105€</span> <strong class="text-success">90€</strong></td>
+                            <td><span class="badge bg-success">15€</span></td>
+                            <td><a href="reservation.html?forfait=decouverte" class="btn btn-primary btn-sm">Choisir</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Relaxation</strong></td>
+                            <td>Massage relaxant + Manucure</td>
+                            <td>2h</td>
+                            <td><span class="text-decoration-line-through">105€</span> <strong class="text-success">95€</strong></td>
+                            <td><span class="badge bg-success">10€</span></td>
+                            <td><a href="reservation.html?forfait=relaxation" class="btn btn-primary btn-sm">Choisir</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Journée Zen</strong></td>
+                            <td>Soin complet: coiffure, soin visage, massage</td>
+                            <td>4h</td>
+                            <td><span class="text-decoration-line-through">180€</span> <strong class="text-success">150€</strong></td>
+                            <td><span class="badge bg-success">30€</span></td>
+                            <td><a href="reservation.html?forfait=journee-zen" class="btn btn-primary btn-sm">Choisir</a></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Maman & Moi</strong></td>
+                            <td>2 coupes enfant + 1 coupe adulte</td>
+                            <td>2h30</td>
+                            <td><span class="text-decoration-line-through">135€</span> <strong class="text-success">115€</strong></td>
+                            <td><span class="badge bg-success">20€</span></td>
+                            <td><a href="reservation.html?forfait=maman-moi" class="btn btn-primary btn-sm">Choisir</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="mb-5">
+            <h2 class="service-category mb-4">
+                <i class="fas fa-question-circle me-2"></i>Questions Fréquentes
+            </h2>
+            
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            Puis-je annuler ou modifier mon rendez-vous ?
+                        </button>
+                    </h3>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Oui, vous pouvez annuler gratuitement jusqu'à 24h avant le rendez-vous. Pour modifier, contactez-nous par téléphone au 01 23 45 67 89.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                            Acceptez-vous les cartes cadeaux ?
+                        </button>
+                    </h3>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Oui, nous proposons des cartes cadeaux de toutes valeurs. Elles sont valables 1 an et peuvent être utilisées pour tous nos services.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                            Les produits utilisés sont-ils testés sur les animaux ?
+                        </button>
+                    </h3>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Non, tous nos produits sont cruelty-free et certifiés sans test sur animaux. Nous utilisons exclusivement des marques éthiques et responsables.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="text-center my-5 py-5 bg-light rounded">
+            <h3 class="service-category mb-3">Un soin sur mesure vous attend</h3>
+            <p class="lead mb-4">Notre équipe est à votre écoute pour vous conseiller le service adapté à vos besoins.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="reservation.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-calendar-check me-2"></i>Réserver en ligne
+                </a>
+                <a href="contact.html" class="btn btn-outline-primary btn-lg">
+                    <i class="fas fa-phone me-2"></i>Nous appeler
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== MODAL Coupe Femme ===== -->
+    <div class="modal fade" id="modalCoupeFemme" tabindex="-1" aria-labelledby="modalCoupeFemmeLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalCoupeFemmeLabel">Coupe Femme - Détails</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Description complète :</strong></p>
+                    <p>Notre styliste analyse votre morphologie, type de cheveux et style de vie pour créer une coupe qui vous met en valeur.</p>
+                    
+                    <p><strong>Inclus :</strong></p>
+                    <ul>
+                        <li>Consultation personnalisée</li>
+                        <li>Shampoing doux bio</li>
+                        <li>Coupe aux ciseaux</li>
+                        <li>Brushing professionnel</li>
+                        <li>Conseils d'entretien</li>
+                    </ul>
+                    
+                    <p><strong>Produits utilisés :</strong> Shampoing et après-shampoing à la camomille bio</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                    <a href="reservation.html?service=coupe-femme" class="btn btn-primary">Réserver ce service</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Zen & Co</h5>
+                    <p>Votre salon de bien-être à Paris.</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Rue du Calme, 75015 Paris</p>
+                    <p><i class="fas fa-phone me-2"></i>01 23 45 67 89</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Horaires</h5>
+                    <p>Lun - Ven : 9h - 19h</p>
+                    <p>Samedi : 9h - 18h</p>
+                    <p>Dimanche : Fermé</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Suivez-nous</h5>
+                    <a href="#" class="text-white me-3" aria-label="Facebook">
+                        <i class="fab fa-facebook fa-2x"></i>
+                    </a>
+                    <a href="#" class="text-white me-3" aria-label="Instagram">
+                        <i class="fab fa-instagram fa-2x"></i>
+                    </a>
+                    <a href="#" class="text-white" aria-label="TikTok">
+                        <i class="fab fa-tiktok fa-2x"></i>
+                    </a>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="text-center mb-0">&copy; 2025 Zen & Co - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

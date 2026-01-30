@@ -1,0 +1,180 @@
+/* ===== VARIABLES & RESET ===== */
+:root {
+    --primary-color: #8c6d46;
+    --secondary-color: #d4a5a5;
+    --light-color: #f8d7da;
+    --dark-color: #333;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Open Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--dark-color);
+    padding-top: 80px; /* Pour la navbar fixe */
+}
+
+/* ===== NAVBAR PERSONNALISÉE ===== */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--primary-color) !important;
+    font-size: 1.8rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #555 !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+/* ===== JUMBOTRON ===== */
+.jumbotron {
+    background:  url('../images/hero-bg.jpg') center/cover no-repeat;
+    color: rgb(255, 255, 255);
+    padding: 120px 20px;
+    border-radius: 0;
+    margin-bottom: 0;
+}
+
+.jumbotron h1 {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.jumbotron .lead {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.jumbotron .btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    transition: all 0.3s;
+}
+/* Seulement les boutons outline primary */
+.btn-outline-primary {
+    color: #8c6d46 !important;
+    border-color: #8c6d46 !important;
+}
+
+.btn-outline-primary:hover {
+    color: white !important;
+    background-color: #8c6d46 !important;
+    border-color: #8c6d46 !important;
+}
+
+.jumbotron .btn-primary:hover {
+    background-color: #7a5c3a;
+    border-color: #7a5c3a;
+    transform: translateY(-3px);
+}
+
+/* ===== CARDS ===== */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card-body i {
+    color: var(--primary-color);
+}
+
+/* ===== CAROUSEL AVIS ===== */
+.carousel-item .card {
+    border: 2px solid var(--primary-color);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
+
+/* ===== ALERT ===== */
+.alert-success {
+    background-color: #e8f5e9;
+    border-color: #c8e6c9;
+    color: #2e7d32;
+    border-radius: 15px;
+}
+
+/* ===== FOOTER ===== */
+footer a.text-white:hover {
+    color: var(--light-color) !important;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .jumbotron h1 {
+        font-size: 2.5rem;
+    }
+    .jumbotron .lead {
+        font-size: 1.2rem;
+    }
+    body {
+        padding-top: 70px;
+    }
+}
+/* ===== CORRECTIONS ACCESSIBILITÉ ===== */
+
+/* Style pour les cartes du carrousel (remplace le style inline) */
+.avis-card {
+    max-width: 600px;
+    margin: 0 auto;
+    border: 2px solid var(--light-color);
+}
+
+/* Masquer visuellement mais garder pour les lecteurs d'écran */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+/* ===== ICÔNES PERSONNALISÉES ===== */
+.text-primary {
+    color: #8c6d46 !important;
+}
+
+/* Pour les icônes spécifiques si besoin */
+.fa-cut,
+.fa-spa,
+.fa-hand-holding-heart {
+    color: #8c6d46;
+}
+
+/* Pour toutes les icônes FontAwesome avec text-primary */
+i.text-primary {
+    color: #8c6d46;
+}
