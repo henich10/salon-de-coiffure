@@ -1,4 +1,3 @@
-/* ===== VARIABLES & RESET ===== */
 :root {
     --primary-color: #8c6d46;
     --secondary-color: #d4a5a5;
@@ -17,10 +16,9 @@
 body {
     font-family: var(--font-body);
     color: var(--dark-color);
-    padding-top: 80px; /* Pour la navbar fixe */
+    padding-top: 80px; 
 }
 
-/* ===== NAVBAR PERSONNALISÉE ===== */
 .navbar {
     background-color: rgba(255, 255, 255, 0.95) !important;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
@@ -44,7 +42,6 @@ body {
     color: var(--primary-color) !important;
 }
 
-/* ===== JUMBOTRON ===== */
 .jumbotron {
     background:  url('../images/hero-bg.jpg') center/cover no-repeat;
     color: rgb(255, 255, 255);
@@ -71,7 +68,6 @@ body {
     font-size: 1.2rem;
     transition: all 0.3s;
 }
-/* Seulement les boutons outline primary */
 .btn-outline-primary {
     color: #8c6d46 !important;
     border-color: #8c6d46 !important;
@@ -89,7 +85,6 @@ body {
     transform: translateY(-3px);
 }
 
-/* ===== CARDS ===== */
 .card {
     border: none;
     border-radius: 15px;
@@ -106,7 +101,6 @@ body {
     color: var(--primary-color);
 }
 
-/* ===== CAROUSEL AVIS ===== */
 .carousel-item .card {
     border: 2px solid var(--primary-color);
 }
@@ -116,7 +110,6 @@ body {
     width: 5%;
 }
 
-/* ===== ALERT ===== */
 .alert-success {
     background-color: #e8f5e9;
     border-color: #c8e6c9;
@@ -124,12 +117,10 @@ body {
     border-radius: 15px;
 }
 
-/* ===== FOOTER ===== */
 footer a.text-white:hover {
     color: var(--light-color) !important;
 }
 
-/* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
     .jumbotron h1 {
         font-size: 2.5rem;
@@ -141,16 +132,13 @@ footer a.text-white:hover {
         padding-top: 70px;
     }
 }
-/* ===== CORRECTIONS ACCESSIBILITÉ ===== */
 
-/* Style pour les cartes du carrousel (remplace le style inline) */
 .avis-card {
     max-width: 600px;
     margin: 0 auto;
     border: 2px solid var(--light-color);
 }
 
-/* Masquer visuellement mais garder pour les lecteurs d'écran */
 .sr-only {
     position: absolute;
     width: 1px;
@@ -162,19 +150,16 @@ footer a.text-white:hover {
     white-space: nowrap;
     border: 0;
 }
-/* ===== ICÔNES PERSONNALISÉES ===== */
 .text-primary {
     color: #8c6d46 !important;
 }
 
-/* Pour les icônes spécifiques si besoin */
 .fa-cut,
 .fa-spa,
 .fa-hand-holding-heart {
     color: #8c6d46;
 }
 
-/* Pour toutes les icônes FontAwesome avec text-primary */
 i.text-primary {
     color: #8c6d46;
 }

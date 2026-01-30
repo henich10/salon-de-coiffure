@@ -1,6 +1,4 @@
-/* ===== PAGE GALERIE ===== */
 
-/* Titre principal */
 .galerie-title {
     color: var(--primary-color);
     font-weight: 700;
@@ -9,7 +7,6 @@
     display: inline-block;
 }
 
-/* Filtres */
 .filter-btn {
     border-radius: 25px;
     padding: 10px 20px;
@@ -30,7 +27,6 @@
     border-color: var(--primary-color);
 }
 
-/* Cartes de galerie */
 .galerie-card {
     border: none;
     border-radius: 15px;
@@ -66,7 +62,6 @@
     margin-bottom: 10px;
 }
 
-/* Animation pour le filtrage */
 .galerie-item {
     opacity: 1;
     transform: scale(1);
@@ -82,7 +77,6 @@
     overflow: hidden;
 }
 
-/* Carousel */
 .carousel-item {
     padding: 20px;
 }
@@ -108,17 +102,14 @@
     opacity: 1;
 }
 
-/* Vidéo */
 video {
     border-radius: 10px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
 
-/* Section Call to Action */
 .bg-light {
     background-color: #c7bbaa !important;
 }
-/* Bouton "Réserver maintenant" en beige */
 .btn-beige {
     background-color: #8c6d46 !important;
     border-color: #8c6d46 !important;
@@ -131,7 +122,6 @@ video {
     transform: translateY(-2px);
     box-shadow: 0 5px 15px rgba(140, 109, 70, 0.3);
 }
-/* Responsive */
 @media (max-width: 768px) {
     .galerie-card img {
         height: 200px;

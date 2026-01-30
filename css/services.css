@@ -1,6 +1,4 @@
-/* ===== PAGE SERVICES ===== */
 
-/* Titre principal */
 .page-title {
     color: var(--primary-color);
     font-weight: 700;
@@ -19,7 +17,6 @@
     background-color: var(--primary-color);
 }
 
-/* Catégories de services */
 .service-category {
     color: var(--primary-color);
     font-weight: 600;
@@ -28,7 +25,6 @@
     margin-bottom: 30px;
 }
 
-/* Cartes de services */
 .service-card {
     border: 1px solid #eaeaea;
     border-radius: 12px;
@@ -46,14 +42,12 @@
     padding: 25px;
 }
 
-/* Noms des services */
 .service-name {
     color: var(--primary-color);
     font-weight: 600;
     font-size: 1.2rem;
 }
 
-/* Badges de prix */
 .badge.bg-primary {
     background-color: var(--primary-color) !important;
     font-size: 0.9rem;
@@ -61,7 +55,6 @@
     border-radius: 20px;
 }
 
-/* Boutons */
 .btn-primary {
     background-color: var(--primary-color);
     border-color: var(--primary-color);
@@ -71,7 +64,7 @@
 }
 
 .btn-primary:hover {
-    background-color: #7a5c3a; /* Beige foncé */
+    background-color: #7a5c3a; 
     border-color: #7a5c3a;
 }
 .btn-outline-primary {
@@ -88,7 +81,6 @@
     transform: translateY(-2px);
 }
 
-/* Tableau des forfaits */
 .table {
     border-radius: 10px;
     overflow: hidden;
@@ -102,7 +94,6 @@
     background-color: rgba(140, 109, 70, 0.05);
 }
 
-/* Accordéon FAQ */
 .accordion-button {
     font-weight: 500;
     color: var(--primary-color);
@@ -118,7 +109,6 @@
     box-shadow: 0 0 0 0.25rem rgba(140, 109, 70, 0.25);
 }
 
-/* Alert promotion */
 .alert-success {
 background-color: #f0f9f1;    border-color: #a3cfbb;
     color: #0f5132;
@@ -129,13 +119,11 @@ background-color: #f0f9f1;    border-color: #a3cfbb;
     color: var(--primary-color);
 }
 
-/* Navigation rapide */
 a.btn-outline-primary.btn-sm {
     padding: 6px 15px;
     font-size: 0.85rem;
 }
 
-/* Modal */
 .modal-content {
     border-radius: 15px;
     border: none;
@@ -152,17 +140,14 @@ a.btn-outline-primary.btn-sm {
     font-weight: 600;
 }
 
-/* Section CTA */
 .bg-light {
     background-color: #c7bbaa!important;
 }
 
-/* Scroll smooth pour les ancres */
 html {
     scroll-behavior: smooth;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
     .service-card .card-body {
         padding: 20px;
