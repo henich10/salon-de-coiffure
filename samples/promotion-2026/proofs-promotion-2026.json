@@ -1,0 +1,52 @@
+{
+  "contract": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "chainId": 31337,
+  "root": "0x3091044cc348ee88a46a4a003b32473d3b5be70cdbf7240ed0bc1f03b08eb1ca",
+  "label": "Promotion SSIR 2026",
+  "count": 5,
+  "diplomes": [
+    {
+      "file": "diplome_SSIR-2026-001.pdf",
+      "docHash": "0x931bfc2506bee54c18d468ad9dbd8452b44e12be249ab51f0d240c794256d6f0",
+      "proof": [
+        "0x3ddfe4466b8d57237d5d41fec513f6414569ee49df8817095da62c34c763c525",
+        "0x63782d9869cee98cb9e00ea888c88d9e8d9b58ba510bd9ca417b1fe3949abd22",
+        "0x833a07c6c235dc60fc7c2d244571f0d930ca8408c232767a6242448c1c6f6193"
+      ]
+    },
+    {
+      "file": "diplome_SSIR-2026-002.pdf",
+      "docHash": "0xe1a870eb91bd31cc36adaec70f4cacdcd2e1c0b3bab635d2cc723e80fa45de23",
+      "proof": [
+        "0x72d016c83d0c5616b4004e4f4890246dada8f4c34657f686b80ad8b350a8bb82",
+        "0x63782d9869cee98cb9e00ea888c88d9e8d9b58ba510bd9ca417b1fe3949abd22",
+        "0x833a07c6c235dc60fc7c2d244571f0d930ca8408c232767a6242448c1c6f6193"
+      ]
+    },
+    {
+      "file": "diplome_SSIR-2026-003.pdf",
+      "docHash": "0x51cdd436bb3292af13f8adc56723a88d1cf5a4c201360be663bcf81f5ed75677",
+      "proof": [
+        "0x7f6f82662cb1f1b5661d5d21baa5833cf7aa8d2d0d646bdce789f7d5bcec1762",
+        "0xcdb67d4b51211803a3362a53b386996b540522b25f4aa91416867bc810ce355c",
+        "0x833a07c6c235dc60fc7c2d244571f0d930ca8408c232767a6242448c1c6f6193"
+      ]
+    },
+    {
+      "file": "diplome_SSIR-2026-004.pdf",
+      "docHash": "0xbb00524af13516d6da5057ce8aed3cf1dadc65c96917ab6123617ced2c09e9c2",
+      "proof": [
+        "0x482767b912f8ea70d43d9cd79021a48ef118a1d5332e3e4b91fef2b5d37a5b17",
+        "0xcdb67d4b51211803a3362a53b386996b540522b25f4aa91416867bc810ce355c",
+        "0x833a07c6c235dc60fc7c2d244571f0d930ca8408c232767a6242448c1c6f6193"
+      ]
+    },
+    {
+      "file": "diplome_SSIR-2026-005.pdf",
+      "docHash": "0x1739d9e08360dad0a24922e46d55dc86f3c31cdbfdf59fbc962f2c779afd6b73",
+      "proof": [
+        "0xa93309a5b6ff28b5ff082aabad0cddb2a192270c8fd9e36f52442b53f33e0b46"
+      ]
+    }
+  ]
+}
